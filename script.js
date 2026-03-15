@@ -43,11 +43,11 @@ async function setGame() {
             let row =[];
             for(let j = 0 ; j < solveData.solution[0].length; j++){
                 let cellValue = solveData.solution[i][j];
-
+unsolvedArray
                     row.push(cellValue.toString());
                 
             }
-            unsolvedArray.push(row);
+            solvedArray.push(row);
         }
 
         for(let i = 1 ; i <= 9 ; i++){
